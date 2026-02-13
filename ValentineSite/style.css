@@ -1,0 +1,137 @@
+/* --- FONTS --- */
+.font-romantic {
+    font-family: 'Pinyon Script', cursive;
+    font-weight: 400; 
+}
+
+.font-button {
+    font-family: 'Pangolin', cursive;
+    letter-spacing: 0.5px;
+}
+
+.font-body {
+    font-family: 'Poppins', sans-serif;
+}
+
+/* --- BACKGROUNDS --- */
+
+/* 1. Initial Background */
+.romantic-bg {
+    background-image: url('images/Gemini_Generated_Image_nfnfzbnfnfzbnfnf.png'); 
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+    background-attachment: fixed;
+}
+
+/* 2. Final Background Layer */
+#final-bg-layer {
+    background-image: url('images/us.jpg'); 
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+    z-index: 5; 
+    transition: opacity 1.5s ease-in-out;
+}
+
+/* --- OPTIMIZED GLOW LOGIC --- */
+.sparkle-hover {
+    transition: transform 0.3s ease-out, text-shadow 0.3s ease, box-shadow 0.3s ease, background-color 0.3s ease;
+    cursor: default;
+}
+
+h1.sparkle-hover {
+    text-shadow: 0 0 20px rgba(255, 105, 180, 0.8);
+}
+
+button.sparkle-hover {
+    cursor: pointer;
+    box-shadow: 0 0 20px rgba(236, 72, 153, 0.6);
+}
+
+.sparkle-hover:hover {
+    transform: scale(1.05);
+}
+
+h1.sparkle-hover:hover {
+    text-shadow: 0 0 30px #DC143C, 0 0 60px #FF0000;
+    color: #fff0f5; 
+}
+
+button.sparkle-hover:hover {
+    background-color: #DC143C; 
+    box-shadow: 0 0 30px #DC143C, 0 0 50px #8B0000;
+}
+
+/* --- GLASSMORPHISM --- */
+.glass-box {
+    background: rgba(255, 255, 255, 0.25);
+    backdrop-filter: blur(12px);
+    -webkit-backdrop-filter: blur(12px);
+    border: 1px solid rgba(255, 255, 255, 0.3);
+    box-shadow: 0 8px 32px 0 rgba(31, 38, 135, 0.2);
+}
+
+/* --- UTILITIES --- */
+.heart-particle {
+    position: absolute;
+    pointer-events: none;
+    z-index: 50;
+}
+
+/* Music toggle button */
+#music-toggle {
+    animation: pulse-glow 2s ease-in-out infinite;
+}
+
+@keyframes pulse-glow {
+    0%, 100% {
+        box-shadow: 0 0 10px rgba(255, 255, 255, 0.3);
+    }
+    50% {
+        box-shadow: 0 0 20px rgba(255, 182, 193, 0.6), 0 0 30px rgba(255, 105, 180, 0.4);
+    }
+}
+
+#music-toggle:hover {
+    transform: scale(1.1);
+    box-shadow: 0 0 25px rgba(255, 182, 193, 0.8);
+}
+
+/* --- RESPONSIVE FIXES --- */
+@media (max-width: 640px) {
+    .font-romantic {
+        font-size: 3rem !important;
+    }
+    
+    #final-box {
+        padding: 1.5rem;
+        max-height: 85vh;
+    }
+}
+
+/* --- BUTTON CONTAINER FIX --- */
+#btn-container {
+    position: relative;
+    min-height: 80px;
+}
+
+#btn-no, #btn-yes {
+    position: relative;
+}
+
+/* --- FINAL SECTION CENTERING --- */
+#final-section {
+    pointer-events: none;
+}
+
+#final-box {
+    pointer-events: auto;
+}
+
+/* Ensure images load properly */
+img {
+    max-width: 100%;
+    height: auto;
+    display: block;
+}
